@@ -1,0 +1,37 @@
+PASS
+Assertions: 45074692
+Drones: 2500
+Intervals: 8829 x 1/60 s
+Show duration: 147.15 s
+Violating pairs: 0
+Colliding intervals: 0
+Required minimum distance: 2 m; parallel ordered routes use fixed depth rows
+Mean safety check: 0.00904363 ms
+Max safety check: 0.0601 ms
+Certified intervals: 8829
+Column-pruned intervals: 0
+Row-pruned intervals: 0
+Reference swept-grid mean ms: 1.67621
+Max candidates: 0
+Measured maximum speed: 48.2908 m/s
+Measured maximum acceleration: 29.8907 m/s^2
+Speed limit: 50 m/s
+Acceleration limit: 30 m/s^2
+Scope: all 2500 IDs including unlit drones, all transitions and in-scene motions.
+
+Formation groups (numeric DroneGroup values):
+WAVES / SEAGULLS: 2453 lit / 2500 total; groups 1=1521 2=370 3=562
+BUGI: 900 lit / 2500 total; groups 4=380 5=60 6=460
+BUSAN CONTAINER SHIP: 2140 lit / 2500 total; groups 7=550 8=430 9=480 10=430 11=250
+GWANGAN BRIDGE: 2197 lit / 2500 total; groups 12=710 13=508 14=245 15=734
+BUSAN CINEMA CENTER: 2269 lit / 2500 total; groups 16=211 17=548 18=1510
+BUSAN / LIGHT FINALE: 2316 lit / 2500 total; groups 19=2052 20=264
+
+Cached group transition plans:
+WAVES / SEAGULLS: stages=2, depth channels=1, mean XY distance=55.4935m (index=55.4935m), max |z|=61.25m
+BUGI: stages=3, depth channels=1, mean XY distance=61.9839m (index=61.9839m), max |z|=61.25m
+BUSAN CONTAINER SHIP: stages=4, depth channels=1, mean XY distance=55.5787m (index=55.5787m), max |z|=61.25m
+GWANGAN BRIDGE: stages=4, depth channels=1, mean XY distance=48.3032m (index=48.3032m), max |z|=61.25m
+BUSAN CINEMA CENTER: stages=3, depth channels=1, mean XY distance=58.4311m (index=58.4311m), max |z|=61.25m
+BUSAN / LIGHT FINALE: stages=2, depth channels=1, mean XY distance=52.5154m (index=52.5154m), max |z|=61.25m
+Assignments exported to transition_assignments.csv
