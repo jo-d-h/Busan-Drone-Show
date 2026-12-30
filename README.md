@@ -2,15 +2,13 @@
 
 가상 드론 **2,500대**로 부산의 바다와 도시를 6개 장면에 담은 드론쇼 시뮬레이션입니다.
 
-> 3인 팀 · 비주얼컴퓨팅 수업 · 2026.11 ~ 2026.12 · **조동현: 팀장, 스토리텔링·통합 담당**
+> 3인 팀 · 비주얼컴퓨팅 수업 · 2026.11 ~ 2026.12 · **팀장, 스토리텔링·통합 담당**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-467E9B?style=flat-square&logo=opengl&logoColor=white) ![GLSL](https://img.shields.io/badge/GLSL-334155?style=flat-square)
 
 [![시연 영상 YouTube](https://img.shields.io/badge/YouTube-%EC%8B%9C%EC%97%B0%20%EC%98%81%EC%83%81-B42318?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/J2JbHlOS91s)
 
 [![드론쇼 6개 장면 미리보기](Preview/scenes_overview.png)](https://youtu.be/J2JbHlOS91s)
-
-이미지를 누르면 시연 영상을 볼 수 있습니다.
 
 ## 🎬 공연 구성
 
